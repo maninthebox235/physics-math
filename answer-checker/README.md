@@ -22,8 +22,15 @@ Put answers containing `$` in single quotes.
 - `reading_answers.json`: the 40 answers. `reading_key.json`: the facts and verdicts expected for each, written before any AI read them.
 - `reading_prompt.md`: the instructions given to the reader.
 
+## Result, 2026-12-29
+
+One run. A Claude Sonnet helper given only the answers and the instructions, not the key, read 213 of 213 facts correctly, added none, and all 40 verdicts matched. Score it again with `python read_answer.py --score results_2026-12-29.json`.
+
+The helper read all 40 answers in one sitting. `--measure` reads one per call through Claude Code, and that route has only been tested with simulated replies.
+
 ## Limits
 
+- 40 clean, short answers is a small test. A perfect score here does not mean the reader makes no mistakes.
 - The same author wrote the policy, the rules, the answers and the key, so scores show how it does on this set, not on a real policy.
 - The quote check catches invented wording. It does not catch a real quote that is misread.
 - The checker judges the decision, not the reason given for it.
