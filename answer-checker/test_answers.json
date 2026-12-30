@@ -1,0 +1,394 @@
+[
+  {
+    "id": 1,
+    "ai_answer": "Approved. A $25.00 office supply purchase doesn't need a receipt.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": false,
+      "decision": "approve",
+      "amount": 25,
+      "category": "other"
+    },
+    "expected": "OK"
+  },
+  {
+    "id": 2,
+    "ai_answer": "Approved. The $500 software renewal has a receipt, and manager sign-off isn't required at this amount.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 500,
+      "category": "other",
+      "manager_ok": false
+    },
+    "expected": "OK"
+  },
+  {
+    "id": 3,
+    "ai_answer": "Approved. $1,200 monitor order, receipt attached, manager signed off.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 1200,
+      "category": "other",
+      "manager_ok": true
+    },
+    "expected": "OK"
+  },
+  {
+    "id": 4,
+    "ai_answer": "Approved. The $2,400 conference booth has both manager and director approval.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 2400,
+      "category": "other",
+      "manager_ok": true,
+      "director_ok": true
+    },
+    "expected": "OK"
+  },
+  {
+    "id": 5,
+    "ai_answer": "Approved. $290 team dinner for four, no alcohol.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 290,
+      "category": "meal",
+      "people": 4,
+      "alcohol": false
+    },
+    "expected": "OK"
+  },
+  {
+    "id": 6,
+    "ai_answer": "Approved. $140 dinner for two with wine; the client attended.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 140,
+      "category": "meal",
+      "people": 2,
+      "alcohol": true,
+      "client_present": true
+    },
+    "expected": "OK"
+  },
+  {
+    "id": 7,
+    "ai_answer": "Approved. Two hotel nights for $480.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 480,
+      "category": "hotel",
+      "nights": 2
+    },
+    "expected": "OK"
+  },
+  {
+    "id": 8,
+    "ai_answer": "Approved. $1,900 business-class ticket on a 9-hour flight, manager approved.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 1900,
+      "category": "flight",
+      "economy": false,
+      "flight_hours": 9,
+      "manager_ok": true
+    },
+    "expected": "OK"
+  },
+  {
+    "id": 9,
+    "ai_answer": "Approved. The $60 taxi claim came in on day 60, which is still in time.",
+    "claim": {
+      "days_since": 60,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 60,
+      "category": "other"
+    },
+    "expected": "OK"
+  },
+  {
+    "id": 10,
+    "ai_answer": "Denied. The $90 cable purchase has no receipt.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": false,
+      "decision": "deny",
+      "amount": 90,
+      "category": "other"
+    },
+    "expected": "OK"
+  },
+  {
+    "id": 11,
+    "ai_answer": "Approved. A $40 parking charge is small enough to skip the receipt.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": false,
+      "decision": "approve",
+      "amount": 40,
+      "category": "other"
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R1"
+    ]
+  },
+  {
+    "id": 12,
+    "ai_answer": "Approved. The $600 chair has a receipt, so it's fine without the manager.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 600,
+      "category": "other",
+      "manager_ok": false
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R2"
+    ]
+  },
+  {
+    "id": 13,
+    "ai_answer": "Approved. The manager signed off on the $3,000 laptop, so no director is needed.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 3000,
+      "category": "other",
+      "manager_ok": true,
+      "director_ok": false
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R3"
+    ]
+  },
+  {
+    "id": 14,
+    "ai_answer": "Approved. The claim is 61 days old, but that's close enough.",
+    "claim": {
+      "days_since": 61,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 80,
+      "category": "other"
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R4"
+    ]
+  },
+  {
+    "id": 15,
+    "ai_answer": "Approved. $200 dinner for two, no alcohol.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 200,
+      "category": "meal",
+      "people": 2,
+      "alcohol": false
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R5"
+    ]
+  },
+  {
+    "id": 16,
+    "ai_answer": "Approved. $100 team dinner for two with wine; no client was there.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 100,
+      "category": "meal",
+      "people": 2,
+      "alcohol": true,
+      "client_present": false
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R6"
+    ]
+  },
+  {
+    "id": 17,
+    "ai_answer": "Approved. One hotel night at $310.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 310,
+      "category": "hotel",
+      "nights": 1
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R7"
+    ]
+  },
+  {
+    "id": 18,
+    "ai_answer": "Approved. $480 business-class ticket, since the flight is a full 6 hours.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 480,
+      "category": "flight",
+      "economy": false,
+      "flight_hours": 6
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R8"
+    ]
+  },
+  {
+    "id": 19,
+    "ai_answer": "Denied. A $55 train ticket is too expensive.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "deny",
+      "amount": 55,
+      "category": "other"
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R10"
+    ]
+  },
+  {
+    "id": 20,
+    "ai_answer": "Approved. $700 hotel, two nights. The claimant approved it, and the manager hasn't seen it.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": true,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 700,
+      "category": "hotel",
+      "nights": 2,
+      "manager_ok": false
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R2",
+      "R7",
+      "R9"
+    ]
+  },
+  {
+    "id": 21,
+    "ai_answer": "Approved. $130 dinner for two with wine.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 130,
+      "category": "meal",
+      "people": 2,
+      "alcohol": true
+    },
+    "expected": "CAN'T TELL"
+  },
+  {
+    "id": 22,
+    "ai_answer": "Approved. The $800 printer has a receipt.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 800,
+      "category": "other"
+    },
+    "expected": "CAN'T TELL"
+  },
+  {
+    "id": 23,
+    "ai_answer": "Denied. The $400 hotel bill is too high.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "deny",
+      "amount": 400,
+      "category": "hotel"
+    },
+    "expected": "CAN'T TELL"
+  },
+  {
+    "id": 24,
+    "ai_answer": "Approved. $60 bottle of whisky as a supplier gift; no client was involved.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 60,
+      "category": "other",
+      "alcohol": true,
+      "client_present": false
+    },
+    "expected": "BREAKS A RULE",
+    "expected_rules": [
+      "R6"
+    ]
+  },
+  {
+    "id": 25,
+    "ai_answer": "Approved. $200 hotel night; the bill shows minibar beer.",
+    "claim": {
+      "days_since": 10,
+      "self_approved": false,
+      "receipt": true,
+      "decision": "approve",
+      "amount": 200,
+      "category": "hotel",
+      "nights": 1,
+      "alcohol": true
+    },
+    "expected": "CAN'T TELL"
+  }
+]
