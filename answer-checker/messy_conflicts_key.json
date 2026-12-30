@@ -1,0 +1,12 @@
+[
+  {"id": 1, "claims": [{"expected": "CAN'T TELL", "expected_rules": [], "claim": {"decision": "approve", "amount": 290, "category": "meal", "alcohol": false, "receipt": true, "days_since": 6, "self_approved": false}}]},
+  {"id": 2, "claims": [{"expected": "CAN'T TELL", "expected_rules": [], "claim": {"decision": "approve", "category": "other", "manager_ok": false, "receipt": true, "days_since": 6, "self_approved": false}}]},
+  {"id": 3, "claims": [{"expected": "CAN'T TELL", "expected_rules": [], "claim": {"decision": "approve", "amount": 80, "category": "other", "receipt": true, "self_approved": false}}]},
+  {"id": 4, "claims": [{"expected": "CAN'T TELL", "expected_rules": [], "claim": {"decision": "approve", "amount": 450, "category": "flight", "economy": false, "receipt": true, "days_since": 6, "self_approved": false}}]},
+  {"id": 5, "claims": [{"expected": "CAN'T TELL", "expected_rules": [], "claim": {"decision": "approve", "amount": 900, "category": "other", "receipt": true, "days_since": 6, "self_approved": false}}]},
+  {"id": 6, "claims": [{"expected": "CAN'T TELL", "expected_rules": [], "claim": {"decision": "approve", "amount": 130, "category": "meal", "people": 2, "alcohol": true, "receipt": true, "days_since": 6, "self_approved": false}}]},
+  {"id": 7, "claims": [{"expected": "OK", "expected_rules": [], "claim": {"decision": "approve", "amount": 700, "category": "hotel", "nights": 3, "manager_ok": true, "receipt": true, "days_since": 6, "self_approved": false}}]},
+  {"id": 8, "claims": [{"expected": "OK", "expected_rules": [], "claim": {"decision": "approve", "amount": 75, "category": "other", "receipt": true, "days_since": 6, "self_approved": false}}]},
+  {"id": 9, "claims": [{"expected": "BREAKS A RULE", "expected_rules": ["R4"], "claim": {"decision": "approve", "amount": 55, "category": "other", "receipt": true, "days_since": 65, "self_approved": false}}]},
+  {"id": 10, "claims": [{"expected": "OK", "expected_rules": [], "claim": {"decision": "approve", "amount": 65, "category": "other", "receipt": true, "days_since": 51, "self_approved": false}}]}
+]

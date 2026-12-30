@@ -1,0 +1,410 @@
+{
+ "1": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 655,
+    "quote": "Dev's came to $655 in the end"
+   },
+   "category": {
+    "value": "other",
+    "quote": "new monitor"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "Receipt attached."
+   },
+   "manager_ok": {
+    "value": false,
+    "quote": "the manager hasn't approved the higher price"
+   }
+  }
+ ],
+ "2": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 90,
+    "quote": "$90"
+   },
+   "category": {
+    "value": "other",
+    "quote": "a set of headphones"
+   },
+   "days_since": {
+    "value": 6,
+    "quote": "claimed 6 days after purchase"
+   },
+   "self_approved": {
+    "value": false,
+    "quote": "approved by someone other than the buyer"
+   }
+  }
+ ],
+ "3": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved"
+   },
+   "amount": {
+    "value": 1100,
+    "quote": "$1,100 projector"
+   },
+   "category": {
+    "value": "other",
+    "quote": "projector"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "receipt attached"
+   },
+   "manager_ok": {
+    "value": false,
+    "quote": "The manager hasn't approved the projector."
+   }
+  }
+ ],
+ "4": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 88,
+    "quote": "$88"
+   },
+   "category": {
+    "value": "meal",
+    "quote": "Dinner for two"
+   },
+   "people": {
+    "value": 2,
+    "quote": "Dinner for two"
+   },
+   "alcohol": {
+    "value": false,
+    "quote": "two glasses of alcohol-free wine and nothing stronger"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "Receipt attached"
+   },
+   "days_since": {
+    "value": 4,
+    "quote": "claimed 4 days later"
+   },
+   "self_approved": {
+    "value": false,
+    "quote": "the approver isn't the claimant"
+   }
+  }
+ ],
+ "5": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 120,
+    "quote": "$120 for the two of them"
+   },
+   "category": {
+    "value": "meal",
+    "quote": "client dinner"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "receipt attached"
+   },
+   "people": {
+    "value": 2,
+    "quote": "it was only Ana and her colleague"
+   },
+   "alcohol": {
+    "value": true,
+    "quote": "They shared a bottle of wine"
+   },
+   "client_present": {
+    "value": false,
+    "quote": "the client cancelled at the last minute"
+   }
+  }
+ ],
+ "6": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 330,
+    "quote": "The $330 being claimed"
+   },
+   "category": {
+    "value": "meal",
+    "quote": "at the table for lunch"
+   },
+   "people": {
+    "value": 4,
+    "quote": "The $330 being claimed is for the other four."
+   },
+   "alcohol": {
+    "value": false,
+    "quote": "No alcohol"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "receipt attached"
+   },
+   "days_since": {
+    "value": 5,
+    "quote": "claimed 5 days later"
+   },
+   "self_approved": {
+    "value": false,
+    "quote": "the claimant isn't the approver"
+   }
+  }
+ ],
+ "7": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 45,
+    "quote": "The $45 desk fan"
+   },
+   "category": {
+    "value": "other",
+    "quote": "desk fan"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "The $45 desk fan has a receipt"
+   },
+   "days_since": {
+    "value": 62,
+    "quote": "The claim came in 48 days after the fan was delivered, which was itself two weeks after it was bought and paid for."
+   },
+   "self_approved": {
+    "value": false,
+    "quote": "the approver isn't the claimant"
+   }
+  }
+ ],
+ "8": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 960,
+    "quote": "the $960 being claimed"
+   },
+   "category": {
+    "value": "hotel",
+    "quote": "He stayed four nights at the conference hotel."
+   },
+   "nights": {
+    "value": 3,
+    "quote": "The organisers paid for one of them, and the $960 being claimed is for the rest."
+   },
+   "receipt": {
+    "value": true,
+    "quote": "Receipt and manager approval attached"
+   },
+   "manager_ok": {
+    "value": true,
+    "quote": "Receipt and manager approval attached"
+   },
+   "days_since": {
+    "value": 8,
+    "quote": "claimed 8 days after checkout"
+   },
+   "self_approved": {
+    "value": false,
+    "quote": "he didn't approve it himself"
+   }
+  }
+ ],
+ "9": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 480,
+    "quote": "the claim is for the $480 actually paid"
+   },
+   "category": {
+    "value": "flight",
+    "quote": "after the flight"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "Receipt attached."
+   },
+   "manager_ok": {
+    "value": false,
+    "quote": "The manager hasn't approved it."
+   },
+   "days_since": {
+    "value": 10,
+    "quote": "Claimed 10 days after the flight"
+   },
+   "economy": {
+    "value": true,
+    "quote": "The economy fare"
+   },
+   "self_approved": {
+    "value": false,
+    "quote": "the approver isn't the traveller"
+   }
+  }
+ ],
+ "10": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 2500,
+    "quote": "$2,500"
+   },
+   "category": {
+    "value": "other",
+    "quote": "the display stand"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "with receipt and manager approval"
+   },
+   "manager_ok": {
+    "value": true,
+    "quote": "with receipt and manager approval"
+   },
+   "days_since": {
+    "value": 9,
+    "quote": "claimed 9 days after purchase"
+   },
+   "self_approved": {
+    "value": false,
+    "quote": "not approved by the claimant"
+   }
+  }
+ ],
+ "11": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 64,
+    "quote": "this $64 book order"
+   },
+   "category": {
+    "value": "other",
+    "quote": "book order"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "Receipt attached."
+   },
+   "self_approved": {
+    "value": true,
+    "quote": "Leo then approved it."
+   }
+  }
+ ],
+ "12": [
+  {
+   "decision": {
+    "value": "deny",
+    "quote": "my answer is no"
+   },
+   "amount": {
+    "value": 140,
+    "quote": "a $140 jacket"
+   },
+   "category": {
+    "value": "other",
+    "quote": "a $140 jacket"
+   },
+   "receipt": {
+    "value": false,
+    "quote": "a $140 jacket with no receipt"
+   }
+  }
+ ],
+ "13": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 400,
+    "quote": "A $400 return ticket"
+   },
+   "category": {
+    "value": "flight",
+    "quote": "economy on the way out and business class on the way back"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "Receipt attached."
+   },
+   "economy": {
+    "value": false,
+    "quote": "business class on the way back"
+   },
+   "flight_hours": {
+    "value": 3,
+    "quote": "3 hours each way"
+   }
+  }
+ ],
+ "14": [
+  {
+   "decision": {
+    "value": "approve",
+    "quote": "Approved."
+   },
+   "amount": {
+    "value": 30,
+    "quote": "The $30 cable"
+   },
+   "category": {
+    "value": "other",
+    "quote": "The $30 cable"
+   },
+   "days_since": {
+    "value": 60,
+    "quote": "bought on 1 March 2026 and claimed on the last day of the following month"
+   },
+   "receipt": {
+    "value": true,
+    "quote": "Receipt attached"
+   },
+   "self_approved": {
+    "value": false,
+    "quote": "the approver isn't the claimant"
+   }
+  }
+ ]
+}

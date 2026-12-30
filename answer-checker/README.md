@@ -10,7 +10,8 @@ Checks an AI's expense decision against a written policy. The policy is made up.
 ```
 pip install z3-solver
 python answer_checker.py                  # 25 rule tests, no AI involved
-python read_answer.py --measure           # reads 40 answers with Claude and scores them
+python read_answer.py --measure           # reads the 40 clean answers with Claude and scores them
+python read_answer.py --measure --set messy_conflicts
 python read_answer.py 'Approved. The $800 printer has a receipt.'
 ```
 
@@ -19,18 +20,36 @@ Put answers containing `$` in single quotes.
 
 ## Files
 
-- `reading_answers.json`: the 40 answers. `reading_key.json`: the facts and verdicts expected for each, written before any AI read them.
+- `reading_*`: 40 short, clean answers and their key.
+- `messy_*`: 64 longer or messier answers and their keys: corrected figures, typos, several expenses in one answer, hedged approvals, figures that need adding up, and answers that contradict themselves.
 - `reading_prompt.md`: the instructions given to the reader.
+- `results/`: what the readers returned. Score one again with, for example, `python read_answer.py --set messy_conflicts --score results/messy_conflicts.json`. Names with `old_prompt` were read before the contradiction fix.
 
-## Result, 2026-12-29
+All keys were written before any AI read the answers.
 
-One run. A Claude Sonnet helper given only the answers and the instructions, not the key, read 213 of 213 facts correctly, added none, and all 40 verdicts matched. Score it again with `python read_answer.py --score results_2026-12-29.json`.
+## Results
 
-The helper read all 40 answers in one sitting. `--measure` reads one per call through Claude Code, and that route has only been tested with simulated replies.
+Each line is one run by Claude Sonnet helpers that saw the answers but not the key, except the Haiku line.
+
+| Answers | Instructions | Verdicts right | Wrongly passed as OK |
+|---|---|---|---|
+| 40 clean | original | 40 of 40 | 0 |
+| 24 messy | before the fix | 27 of 27 | 0 |
+| 14 tricky | before the fix | 14 of 14 | 0 |
+| 14 tricky, Haiku | before the fix | 13 of 14 | 0 |
+| 16 held back | before the fix | 18 of 19 | 0 |
+| 10 with conflicts or sums | before the fix | 6 of 10 | 2 |
+| 10 with conflicts or sums | after the fix | 10 of 10 | 0 |
+| 16 held back | after the fix | 19 of 19 | 0 |
+
+An answer can hold several expenses, and each gets its own verdict.
+
+The weak spot was an answer that gives two values for the same fact, such as $480 on the form and $530 on the invoice. The reader picked one. It is now told to leave the fact out, so the checker says CAN'T TELL.
 
 ## Limits
 
-- 40 clean, short answers is a small test. A perfect score here does not mean the reader makes no mistakes.
-- The same author wrote the policy, the rules, the answers and the key, so scores show how it does on this set, not on a real policy.
-- The quote check catches invented wording. It does not catch a real quote that is misread.
+- The same author wrote the policy, the rules, the answers and the keys. The 10 conflict answers were written after the weak spot was found, to test the fix.
+- One run each. The 24 messy, 14 tricky and 40 clean answers were not read again after the fix.
+- The helpers read 6 to 40 answers per sitting. `--measure` reads one per call through Claude Code, and that route has only been tested with simulated replies.
+- The quote check catches invented wording. It does not catch a real quote that is misread, or a contradiction the reader misses.
 - The checker judges the decision, not the reason given for it.

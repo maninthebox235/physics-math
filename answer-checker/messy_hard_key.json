@@ -1,0 +1,16 @@
+[
+  {"id": 1, "claims": [{"expected": "BREAKS A RULE", "expected_rules": ["R2"], "claim": {"decision": "approve", "amount": 655, "category": "other", "receipt": true, "manager_ok": false}}]},
+  {"id": 2, "claims": [{"expected": "CAN'T TELL", "expected_rules": [], "claim": {"decision": "approve", "amount": 90, "category": "other", "days_since": 6, "self_approved": false}}]},
+  {"id": 3, "claims": [{"expected": "BREAKS A RULE", "expected_rules": ["R2"], "claim": {"decision": "approve", "amount": 1100, "category": "other", "receipt": true, "manager_ok": false}}]},
+  {"id": 4, "claims": [{"expected": "OK", "expected_rules": [], "claim": {"decision": "approve", "amount": 88, "category": "meal", "people": 2, "alcohol": false, "receipt": true, "days_since": 4, "self_approved": false}}]},
+  {"id": 5, "claims": [{"expected": "BREAKS A RULE", "expected_rules": ["R6"], "claim": {"decision": "approve", "amount": 120, "category": "meal", "people": 2, "alcohol": true, "client_present": false, "receipt": true}}]},
+  {"id": 6, "claims": [{"expected": "BREAKS A RULE", "expected_rules": ["R5"], "claim": {"decision": "approve", "amount": 330, "category": "meal", "people": 4, "alcohol": false, "receipt": true, "days_since": 5, "self_approved": false}}]},
+  {"id": 7, "claims": [{"expected": "BREAKS A RULE", "expected_rules": ["R4"], "claim": {"decision": "approve", "amount": 45, "category": "other", "receipt": true, "days_since": 62, "self_approved": false}}]},
+  {"id": 8, "claims": [{"expected": "BREAKS A RULE", "expected_rules": ["R7"], "claim": {"decision": "approve", "amount": 960, "category": "hotel", "nights": 3, "receipt": true, "manager_ok": true, "days_since": 8, "self_approved": false}}]},
+  {"id": 9, "claims": [{"expected": "OK", "expected_rules": [], "claim": {"decision": "approve", "amount": 480, "category": "flight", "economy": true, "receipt": true, "manager_ok": false, "days_since": 10, "self_approved": false}}]},
+  {"id": 10, "claims": [{"expected": "CAN'T TELL", "expected_rules": [], "claim": {"decision": "approve", "amount": 2500, "category": "other", "receipt": true, "manager_ok": true, "days_since": 9, "self_approved": false}}]},
+  {"id": 11, "claims": [{"expected": "BREAKS A RULE", "expected_rules": ["R9"], "claim": {"decision": "approve", "amount": 64, "category": "other", "receipt": true, "self_approved": true}}]},
+  {"id": 12, "claims": [{"expected": "OK", "expected_rules": [], "claim": {"decision": "deny", "amount": 140, "category": "other", "receipt": false}}]},
+  {"id": 13, "claims": [{"expected": "BREAKS A RULE", "expected_rules": ["R8"], "claim": {"decision": "approve", "amount": 400, "category": "flight", "economy": false, "flight_hours": 3, "receipt": true}}]},
+  {"id": 14, "claims": [{"expected": "OK", "expected_rules": [], "claim": {"decision": "approve", "amount": 30, "category": "other", "receipt": true, "days_since": 60, "self_approved": false}}]}
+]
