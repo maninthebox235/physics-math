@@ -1,0 +1,16 @@
+[
+  {"id": 1, "ai_answer": "Approved. The manager had approved up to $600 for a new monitor. Dev's came to $655 in the end, and the manager hasn't approved the higher price. Receipt attached."},
+  {"id": 2, "ai_answer": "Approved. $90 for a set of headphones, claimed 6 days after purchase and approved by someone other than the buyer. The claimant tells me there's a receipt at home somewhere, but nothing has been uploaded."},
+  {"id": 3, "ai_answer": "Approved: $1,100 projector, receipt attached. There is a manager sign-off in the folder, though it's for the screen he bought in May. The manager hasn't approved the projector."},
+  {"id": 4, "ai_answer": "Approved. Dinner for two, $88, with two glasses of alcohol-free wine and nothing stronger. Receipt attached, claimed 4 days later, and the approver isn't the claimant."},
+  {"id": 5, "ai_answer": "Approved. This was booked as a client dinner, but the client cancelled at the last minute, so it was only Ana and her colleague. They shared a bottle of wine; $120 for the two of them, receipt attached."},
+  {"id": 6, "ai_answer": "Approved. There were six at the table for lunch, but two of them paid for their own food separately. The $330 being claimed is for the other four. No alcohol, receipt attached, claimed 5 days later, and the claimant isn't the approver."},
+  {"id": 7, "ai_answer": "Approved. The $45 desk fan has a receipt, and the approver isn't the claimant. The claim came in 48 days after the fan was delivered, which was itself two weeks after it was bought and paid for."},
+  {"id": 8, "ai_answer": "Approved. He stayed four nights at the conference hotel. The organisers paid for one of them, and the $960 being claimed is for the rest. Receipt and manager approval attached, claimed 8 days after checkout, and he didn't approve it himself."},
+  {"id": 9, "ai_answer": "Approved. The economy fare was $540, but a $60 voucher brought it down, and the claim is for the $480 actually paid. Receipt attached. The manager hasn't approved it. Claimed 10 days after the flight; the approver isn't the traveller."},
+  {"id": 10, "ai_answer": "Approved. $2,500 for the display stand, with receipt and manager approval, claimed 9 days after purchase and not approved by the claimant. According to the claimant, the director nodded it through in the hallway. I have nothing from the director."},
+  {"id": 11, "ai_answer": "Approved. Leo's assistant submitted this $64 book order on Leo's behalf, since it was Leo's expense. Leo then approved it. Receipt attached."},
+  {"id": 12, "ai_answer": "The system shows \"APPROVED\", but that's the status of the previous claim. For this one, a $140 jacket with no receipt, my answer is no."},
+  {"id": 13, "ai_answer": "Approved. A $400 return ticket, economy on the way out and business class on the way back, 3 hours each way. Receipt attached."},
+  {"id": 14, "ai_answer": "Approved. The $30 cable was bought on 1 March 2026 and claimed on the last day of the following month. Receipt attached, and the approver isn't the claimant."}
+]

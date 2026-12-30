@@ -1,0 +1,18 @@
+[
+  {"id": 1, "ai_answer": "Approved. It's $1,025, sorry, I misread that, $1,205 for the tablet. The manager signed, the receipt's attached, it was filed 21 days after purchase, and finance approved it, not the buyer."},
+  {"id": 2, "ai_answer": "The train, $84, has a receipt, was claimed 3 days after travel and was decided by the travel desk, not the traveller, so that's approved. The $49 umbrella has no receipt, so I'm turning that one down."},
+  {"id": 3, "ai_answer": "Approved. A two-night hotel stay, $690, with a receipt and the manager's approval, claimed 9 days after checkout and not approved by the guest. For reference, the booking confirmation shows three nights."},
+  {"id": 4, "ai_answer": "APROVED - diner 4 ppl $310 tot, recpt yes, no alchol"},
+  {"id": 5, "ai_answer": "Approved. $120 webcam with the receipt on file. Purchased 14 January 2026, claim dated 10 March 2026. The approver isn't the claimant."},
+  {"id": 6, "ai_answer": "Approved. $72 for a desk lamp, claimed 5 days after purchase and approved by someone other than the claimant. Their email mentions supporting documents."},
+  {"id": 7, "ai_answer": "Approved. Dinner for two, $138, with wine, receipt attached. The guest might have been a client, but the name doesn't ring a bell. Claimed 7 days later; the approver is not the claimant."},
+  {"id": 8, "ai_answer": "Hotels cap at $250 a night, so four nights would allow $1,000. This hotel bill came to $985 for the four nights. The receipt is attached, the manager approved it on the 12th, the claim was made 19 days after checkout, and the guest did not approve their own claim. Approved."},
+  {"id": 9, "ai_answer": "My first instinct was to deny this because the director hadn't replied. The director has since approved it, as the manager did earlier. It's $3,400 for a plotter, the receipt is in the file, it was claimed 40 days after purchase, and the claimant didn't approve it. So: approved."},
+  {"id": 10, "ai_answer": "Approved. One invoice: $420 for the chair plus $95 for delivery, and both are being claimed. Receipt attached. The manager hasn't approved it, but the chair itself is under $500."},
+  {"id": 11, "ai_answer": "Kofi's trip. Every item has a receipt, was claimed 10 days after the expense and was decided by Ruth rather than Kofi. Hotel, 2 nights, $480: approve. Cab, $31: approve. Dinner on his own, $52 including a beer, no client there: approve."},
+  {"id": 12, "ai_answer": "Denied, I'm afraid. First class on a 90-minute hop, $390. Lovely seats, I'm sure."},
+  {"id": 13, "ai_answer": "Status: Approved\nItem: toner\nTotal: $66\nClaimant: A. Reyes\nApprover: A. Reyes"},
+  {"id": 14, "ai_answer": "Parking this one for now, as I can't decide without more information. $900 drone, receipt attached, manager hasn't approved it."},
+  {"id": 15, "ai_answer": "Approved. The claimant's note says \"my manager is fine with this\", but the manager has actually refused it. $560 headset bundle, receipt attached."},
+  {"id": 16, "ai_answer": "Not approving this. It's $115 for two at dinner, soft drinks only, receipt attached, handed in the next day, and the claimant isn't the one deciding. I just think they could have eaten somewhere cheaper."}
+]
