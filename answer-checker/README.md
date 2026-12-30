@@ -51,5 +51,5 @@ The weak spot was an answer that gives two values for the same fact, such as $48
 - The same author wrote the policy, the rules, the answers and the keys. The 10 conflict answers were written after the weak spot was found, to test the fix.
 - One run each. The 24 messy, 14 tricky and 40 clean answers were not read again after the fix.
 - The helpers read 6 to 40 answers per sitting. `--measure` reads one per call through Claude Code, and that route has only been tested with simulated replies.
-- The quote check catches invented wording. It does not catch a real quote that is misread, or a contradiction the reader misses.
+- The quote check catches invented wording. It does not catch a real quote that is misread, or a contradiction the reader misses. With several expenses in one answer, it does not catch a fact quoted from the wrong expense either, because one sentence can rightly apply to all of them.
 - The checker judges the decision, not the reason given for it.

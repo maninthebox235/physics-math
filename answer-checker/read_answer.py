@@ -84,10 +84,10 @@ def judge(claim):
     return verdict, [b.split()[0] for b in broken], missing
 
 
-def same_value(a, b):
-    if isinstance(a, bool) or isinstance(b, bool) or not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-        return a == b
-    return abs(a - b) < 0.02  # 5 h 50 min can be written 5.83 or 5.8333
+def same_value(name, a, b):
+    if name == "flight_hours":
+        return abs(a - b) < 0.02  # 5 h 50 min can be written 5.83 or 5.8333
+    return a == b
 
 
 def score(read, test_set):
@@ -119,7 +119,7 @@ def score(read, test_set):
                 elif got is None:
                     missed += 1
                     notes.append(f"{n}: missed {want}")
-                elif same_value(want, got):
+                elif same_value(n, want, got):
                     right += 1
                 else:
                     wrong += 1
